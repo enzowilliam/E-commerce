@@ -1,4 +1,4 @@
-import { Search, ShoppingCart } from 'lucide-react';
+import { Search, ShoppingCart, User } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 interface NavbarProps {
@@ -38,6 +38,7 @@ export const Navbar = ({
               />
             </div>
           )}
+          <User strokeWidth={2} />
           <Link to="/checkout" state={cartItems}>
             <ShoppingCart
               className={
